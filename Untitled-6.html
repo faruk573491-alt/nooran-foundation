@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>নূরান ফাউন্ডেশন | Official System</title>
+
+<style>
+body { margin:0; font-family: Arial; background:#f1f5f9; }
+header { background:#0f172a; color:white; text-align:center; padding:30px; }
+
+nav { background:#111827; text-align:center; padding:10px; }
+nav a { color:white; margin:10px; text-decoration:none; }
+
+section { max-width:1100px; margin:auto; padding:20px; }
+
+.card {
+  background:white;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+
+input, select, textarea {
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+button {
+  background:green;
+  color:white;
+  padding:10px;
+  border:none;
+  width:100%;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.sidebar {
+  background:#111827;
+  color:white;
+  padding:15px;
+}
+
+.sidebar a {
+  display:block;
+  color:white;
+  padding:8px;
+  text-decoration:none;
+}
+
+.dashboard {
+  display:grid;
+  grid-template-columns:1fr 3fr;
+  gap:15px;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+table td, table th {
+  border:1px solid #ddd;
+  padding:10px;
+}
+
+footer {
+  text-align:center;
+  background:#0f172a;
+  color:white;
+  padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>নূরান ফাউন্ডেশন</h1>
+  <p>“কুরআন ও সুন্নাহ দ্বারা পরিচালিত”</p>
+  <p>অলাভজনক মানবকল্যাণ ও দাওয়াহ সংস্থা</p>
+  <p>হেমায়েতপুর, সাভার, ঢাকা–১৩৪০</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#mission">Mission</a>
+  <a href="#membership">Membership</a>
+  <a href="#donation">Donation</a>
+  <a href="#admin">Admin</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="card">
+    <h2>প্রতিষ্ঠানের পরিচয়</h2>
+    <p><b>প্রতিষ্ঠাতা ও চেয়ারম্যান:</b> কে. এম. ওমর ফারুক</p>
+    <p><b>প্রতিষ্ঠাকাল:</b> ৩১ জানুয়ারি ২০২৪</p>
+    <p><b>Email:</b> nooranfoundation@gmail.com</p>
+    <p><b>WhatsApp:</b> +880 1799-611982</p>
+    <p><b>Facebook:</b> Nooran Foundation</p>
+  </div>
+
+  <div class="card">
+    <h3>নামের অর্থ</h3>
+    <p>“নূরান” অর্থ দুইটি আলো—আল-কুরআন এবং রাসূল ﷺ এর সুন্নাহ।</p>
+  </div>
+</section>
+
+<!-- MISSION VISION -->
+<section id="mission">
+  <div class="grid">
+
+    <div class="card">
+      <h3>Mission</h3>
+      <p>কুরআন ও সুন্নাহর আলোকে শিক্ষা, সেবা ও সমাজ সংস্কার।</p>
+    </div>
+
+    <div class="card">
+      <h3>Vision</h3>
+      <p>তাকওয়াভিত্তিক মানবিক ও ঐক্যবদ্ধ ইসলামি সমাজ গঠন।</p>
+    </div>
+
+    <div class="card">
+      <h3>Core Values</h3>
+      <p>তাকওয়া | নৈতিকতা | বিশ্বাসযোগ্যতা | সহযোগিতা | শৃঙ্খলা | সেবা</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section>
+  <div class="card">
+    <h2>লক্ষ্য ও উদ্দেশ্য</h2>
+    <ul>
+      <li>কুরআন ও সুন্নাহর আলোকে সমাজ গঠন</li>
+      <li>শিক্ষা, স্বাস্থ্য, খাদ্য ও বাসস্থান নিশ্চিত করা</li>
+      <li>যুব সমাজ উন্নয়ন ও মাদকমুক্ত সমাজ</li>
+      <li>ত্রাণ, বৃক্ষরোপণ ও রক্তদান কর্মসূচি</li>
+      <li>দুর্যোগে জরুরি সহায়তা</li>
+    </ul>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership">
+  <h2>Membership Application</h2>
+
+  <div class="card">
+
+    <input placeholder="Full Name">
+    <input placeholder="NID / Birth Certificate">
+    <input placeholder="Phone Number">
+    <input placeholder="Email">
+
+    <select>
+      <option>General Member</option>
+      <option>Volunteer</option>
+      <option>Donor Member</option>
+      <option>Executive Member</option>
+    </select>
+
+    <textarea placeholder="Skills / Interest"></textarea>
+
+    <button onclick="alert('Membership Application Submitted Successfully')">
+      Submit Application
+    </button>
+
+  </div>
+</section>
+
+<!-- DONATION -->
+<section id="donation">
+  <h2>Donation System</h2>
+
+  <div class="card">
+
+    <select>
+      <option>Zakat Fund</option>
+      <option>Qurbani Fund</option>
+      <option>Education Fund</option>
+      <option>Humanitarian Fund</option>
+    </select>
+
+    <input placeholder="Mobile / Email">
+    <input placeholder="Amount (৳)">
+
+    <button onclick="alert('Donation Initiated Successfully')">
+      Donate Now
+    </button>
+
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section id="admin">
+  <h2>Admin Dashboard</h2>
+
+  <div class="dashboard">
+
+    <div class="sidebar">
+      <h3>Control Panel</h3>
+      <a href="#">Members</a>
+      <a href="#">Donations</a>
+      <a href="#">Approvals</a>
+      <a href="#">Reports</a>
+    </div>
+
+    <div class="card">
+      <h3>System Overview</h3>
+
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>Sample Member</td>
+          <td>Volunteer</td>
+          <td>Pending</td>
+        </tr>
+      </table>
+
+      <p><b>Total Donations:</b> System Demo Mode</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 নূরান ফাউন্ডেশন | All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nooran Foundation</title>
+</head>
+<body style="font-family: Arial; text-align:center; padding:40px;">
+
+  <!-- HOME SECTION -->
+  <div id="home">
+    <h1>Nooran Foundation</h1>
+    <p>Quran & Sunnah Based Organization</p>
+    <button onclick="showMembership()">Join Membership</button>
+  </div>
+
+  <!-- MEMBERSHIP FORM -->
+  <div id="membership" style="display:none;">
+    <h2>Membership Form</h2>
+
+    <form onsubmit="submitForm(event)">
+      <input id="name" placeholder="Name" required><br><br>
+      <input id="phone" placeholder="Phone" required><br><br>
+      <input id="email" placeholder="Email" required><br><br>
+      <button type="submit">Submit</button>
+    </form>
+
+    <br>
+    <button onclick="goHome()">Back</button>
+  </div>
+
+  <script>
+    function showMembership() {
+      document.getElementById("home").style.display = "none";
+      document.getElementById("membership").style.display = "block";
+    }
+
+    function goHome() {
+      document.getElementById("home").style.display = "block";
+      document.getElementById("membership").style.display = "none";
+    }
+
+    async function submitForm(e) {
+      e.preventDefault();
+
+      const data = {
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        email: document.getElementById("email").value
+      };
+
+      try {
+        const res = await fetch("http://localhost:5000/api/members", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(data)
+        });
+
+        const result = await res.json();
+
+        alert("Submitted! Your ID: " + result.member.id);
+
+      } catch (err) {
+        alert("Error submitting form");
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>নূরান ফাউন্ডেশন | PRO SYSTEM</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background:#f1f5f9;
+}
+
+header {
+  background:#0f172a;
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+
+nav {
+  background:#111827;
+  padding:10px;
+  text-align:center;
+}
+
+nav a {
+  color:white;
+  margin:10px;
+  text-decoration:none;
+}
+
+section {
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+.card {
+  background:white;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+
+input, select, textarea {
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+button {
+  background:green;
+  color:white;
+  padding:10px;
+  border:none;
+  cursor:pointer;
+  width:100%;
+  border-radius:6px;
+}
+
+.dashboard {
+  display:grid;
+  grid-template-columns:1fr 3fr;
+  gap:15px;
+}
+
+.sidebar {
+  background:#111827;
+  color:white;
+  padding:15px;
+  height:100%;
+}
+
+.sidebar a {
+  display:block;
+  color:white;
+  padding:10px;
+  text-decoration:none;
+}
+
+.table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+.table td, .table th {
+  border:1px solid #ddd;
+  padding:10px;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  background:#0f172a;
+  color:white;
+  margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>নূরান ফাউন্ডেশন</h1>
+  <p>কুরআন ও সুন্নাহ দ্বারা পরিচালিত | অলাভজনক সংস্থা</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#join">Membership</a>
+  <a href="#donate">Donate</a>
+  <a href="#admin">Admin</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="card">
+    <h2>Welcome to NURAN FOUNDATION</h2>
+    <p>Humanity • Education • Dawah • Social Welfare</p>
+  </div>
+</section>
+
+<!-- MEMBERSHIP FORM -->
+<section id="join">
+  <h2>Membership Application</h2>
+
+  <div class="card">
+    <input placeholder="Full Name">
+    <input placeholder="Phone Number">
+    <input placeholder="Email">
+    <input placeholder="NID / Birth Certificate">
+
+    <select>
+      <option>General Member</option>
+      <option>Volunteer</option>
+      <option>Donor</option>
+      <option>Executive</option>
+    </select>
+
+    <textarea placeholder="Skills / Interest"></textarea>
+
+    <button onclick="alert('Application Submitted Successfully')">
+      Submit Application
+    </button>
+  </div>
+</section>
+
+<!-- DONATION -->
+<section id="donate">
+  <h2>Donation System</h2>
+
+  <div class="card">
+    <select>
+      <option>Zakat Fund</option>
+      <option>Qurbani Fund</option>
+      <option>Education Fund</option>
+      <option>Iftar Fund</option>
+    </select>
+
+    <input placeholder="Mobile / Email">
+    <input placeholder="Amount (৳)">
+
+    <button onclick="alert('Donation Process Initiated')">
+      Donate Now
+    </button>
+  </div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section id="admin">
+  <h2>Admin Dashboard</h2>
+
+  <div class="dashboard">
+
+    <div class="sidebar">
+      <h3>Menu</h3>
+      <a href="#">Members</a>
+      <a href="#">Donations</a>
+      <a href="#">Approvals</a>
+      <a href="#">Reports</a>
+    </div>
+
+    <div class="card">
+      <h3>Recent Members</h3>
+
+      <table class="table">
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>Example User</td>
+          <td>017xxxxxxxx</td>
+          <td>Pending</td>
+        </tr>
+      </table>
+
+      <h3>Donation Overview</h3>
+      <p>Total Donations: ৳ 0 (Frontend Demo)</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 নূরান ফাউন্ডেশন | PRO SYSTEM VERSION
+</footer>
+
+</body>
+</html>
